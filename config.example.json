@@ -1,0 +1,13 @@
+{
+  "api_key": "YOUR_RESY_API_KEY",
+  "auth_token": "YOUR_RESY_AUTH_TOKEN",
+  "venue_id": "VENUE_ID_HERE",
+  "date": "2026-03-20",
+  "party_size": 2,
+  "preferred_times": ["19:00", "19:30", "18:30", "20:00"],
+  "snipe_date": "2026-03-20",
+  "snipe_time": "06:00",
+  "payment_method_id": "",
+  "max_retries": 10,
+  "retry_interval_seconds": 1.0
+}
